@@ -1,6 +1,7 @@
 Welcome to the RobOrchestra wiki!
 
 Plan:
-Only 6 solenoids required (play C, G, F, Am chords)
+
+6 solenoids in positions fixed relative to each other (play C, G, F, Am chords)
 
 Solenoids move up and down neck on slider
