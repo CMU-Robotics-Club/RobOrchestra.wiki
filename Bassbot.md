@@ -1,0 +1,1 @@
+[Solenoid diagram](http://www.mediafire.com/convkey/98f5/hssy3euog04j94yfg.jpg)
