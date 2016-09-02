@@ -5,7 +5,6 @@
     * Xylobots: small one currently functional. Larger one in progress, parts coming soon
     * Ukulelebot: still in mechanical design phase. Some Arduino code written
     * Music Algorithms: Markov chains. Chords, melody and percussion. Lots of room for creative expansion!
-
 2. Go over GitHub Repo, add contributors
 3. Overview of teams: Mechanical, ECE, Programming
 4. Demo!
@@ -13,6 +12,5 @@
 6. Discuss goals for the year
 
 ### Notes
-
-***
+* 
 
