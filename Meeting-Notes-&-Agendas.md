@@ -1,8 +1,15 @@
-# 9/21/2015 Meeting
+# 9/12/2016 Meeting
 ### Agenda
-1. Create Githubs and add everyone to the RobOrchestra repo. Quick tutorial on using git
-2. Adam will run a tutorial on using SolidWorks, Audrey will teach how to build the solenoid circuit used for Xylobot, Sara will run a Max 7 and Arduino tutorial. Each member can choose which tutorial to participate in based on what area they are most interested in.
-3. Brainstorm short term goals to start in the coming week
+1. Overview, current state of the project
+*Percussion section: snareBot and bassBot. bassBot is bulky, plans to remake.
+*Xylobots: small one currently functional. Larger one in progress, parts coming soon
+*Ukulelebot: still in mechanical design phase. Some Arduino code written
+*Music Algorithms: Markov chains. Chords, melody and percussion. Lots of room for creative expansion!
+2. Go over GitHub Repo, add contributors
+3. Overview of teams: Mechanical, ECE, Programming
+4. Demo!
+5. Go over music algorithm, solenoid circuit, Arduino code
+6. Discuss goals for the year
 
 ### Notes
 
