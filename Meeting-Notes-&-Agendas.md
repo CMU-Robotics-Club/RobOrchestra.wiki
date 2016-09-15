@@ -1,25 +1,25 @@
 # 9/12/2016 Meeting
 
 ### Agenda
-	1. Overview, current state of the project
-		○ Percussion section: snareBot and bassBot. bassBot is bulky, plans to remake.
-		○ Xylobots: small one currently functional. Larger one in progress, parts coming soon, possible old parts we can use?
-		○ Ukulelebot: still in mechanical phase. Some Arduino code written
-		○ Music Algorithms: Markov chains. Chords, melody and percussion. Lots of room for creative expansion!
-	2. Go over GitHub Repo, add contributors
-	3. Overview of teams: Mechanical, ECE, Programming
-	4. Trainings
-	5. Discuss goals for the year
-		○ Redesign Bassbot
-		○ Finish Large Xylobot(also name it….)
-		○ Finish Ukulelebot
-		○ Improve music generation algorithms
-		○ Arrange popular songs for the orchestra
-		○ Perform!
-			§ RoboClub Late Night
-			§ RoboClub Open House/Carnival
-			§ School of Music Preview Party
-			§ Jam sessions with robots!
+1. Overview, current state of the project
+*Percussion section: snareBot and bassBot. bassBot is bulky, plans to remake.
+*Xylobots: small one currently functional. Larger one in progress, parts coming soon, possible old parts we can use?
+*Ukulelebot: still in mechanical phase. Some Arduino code written
+*Music Algorithms: Markov chains. Chords, melody and percussion. Lots of room for creative expansion!
+2. Go over GitHub Repo, add contributors
+3. Overview of teams: Mechanical, ECE, Programming
+4. Trainings
+5. Discuss goals for the year
+*Redesign Bassbot
+*Finish Large Xylobot(also name it….)
+*Finish Ukulelebot
+*Improve music generation algorithms
+*Arrange popular songs for the orchestra
+*Perform!
+*RoboClub Late Night
+*RoboClub Open House/Carnival
+*School of Music Preview Party
+*Jam sessions with robots!
 
 ### Notes
 * 
