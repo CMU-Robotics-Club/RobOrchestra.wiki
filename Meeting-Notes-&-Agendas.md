@@ -22,5 +22,12 @@
        * Jam sessions with robots!
 
 ### Notes
-* 
+**Project Ideas**
+* Computer Vision: have robots read sheet music and play from it
+* Machine Learning: generate music based off an existing piece
+* Composition: Save what orchestra plays in a score, so it can be replayed later. Also maybe transform the score into sheet music that a human could read
+* Machine Learning: Have robot listen to a human performer (through a microphone) and generate chords/harmony to accompany it
+* Woodwind Instruments: recorder or kazoo robot. Oboe robot
+
+
 
