@@ -6,10 +6,11 @@
      * Assign yourself to a card and move to In Progress
      * When finished a card, move to Done
      * Ask for more clarification on a card if you're confused
-2. Go over how to set up orchestra to perform
+2. Talk about additional meeting times
+3. Go over how to set up orchestra to perform
      * How MIDI Flow works
      * Need Processing with MidiBus library installed
-3. Break up into Mechanical, Electrical, Programming
+4. Break up into Mechanical, Electrical, Programming
      * Discuss who wants to work on what card (more than one person per card is fine)
      * Add more cards if there are any new ideas
      * Start working!
