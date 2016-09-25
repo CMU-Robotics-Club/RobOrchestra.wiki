@@ -7,10 +7,11 @@
      * When finished a card, move to Done
      * Ask for more clarification on a card if you're confused
 2. Talk about additional meeting times
-3. Go over how to set up orchestra to perform
+3. Any problems with installations or GitHub?
+4. Go over how to set up orchestra to perform
      * How MIDI Flow works
      * Need Processing with MidiBus library installed
-4. Break up into Mechanical, Electrical, Programming
+5. Break up into Mechanical, Electrical, Programming
      * Discuss who wants to work on what card (more than one person per card is fine)
      * Add more cards if there are any new ideas
      * Start working!
