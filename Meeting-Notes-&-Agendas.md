@@ -1,3 +1,24 @@
+# 10/10/2016 Meeting
+
+### Agenda
+1. Go over the MIDI Standard
+2. Updates on Trello Cards Currently in Progress
+     * Design for Oboe robot (Nalini)
+     * 2nd Drumming arm for Snarebot (Wendy)
+     * Reviving TomBot(Jason and ECE team)
+     * Altering music generation code(David)
+     * Fix Xylobot (Sara)
+3. New ideas for RobOrchestra projects
+     * Run instruments off of Raspberry Pi?
+     * UkuleleBot interest?
+     * Jam Session with Robots?
+     * Other ideas?
+4. Find a card to work on if you don't already have one
+     * Ask Sara if you need suggestions on what you can help with
+     * Or decide none of the cards are interesting and make your own!
+5. Start working! Ask questions!
+
+
 # 9/26/2016 Meeting
 
 ### Agenda
