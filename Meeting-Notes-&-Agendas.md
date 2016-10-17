@@ -1,3 +1,30 @@
+# 10/17/2016 Meeting
+
+### Agenda
+1. Go over how to compose for the orchestra
+     * MuseScore to create MIDI Files
+     * 'Songs' Folder of GitHub has guidelines for composing
+     * MIDI-OX software for routing signals to robots
+2. Updates on Trello Cards Currently in Progress
+     * Design for Oboe robot (Nalini)
+     * 2nd Drumming arm for Snarebot (Wendy)
+     * Reviving TomBot(Jason and ECE team)
+     * Altering music generation code(David)
+     * Fix Xylobot (Sara)
+     * Computer Vision Proof of Concept(Zach)
+3. Raspberry Pi Project (Zach and Sara)
+     * Working on proof of concept
+     * Want to be able to run orchestra without a laptop
+     * Use a raspberry pi as designated computer to route MIDI signals
+     * Anyone interested is welcome to join!
+4. UkuleleBot Project(Avishi, Riya, Amulya)
+     * Build off of UkuleleBot design from last year
+     * Shop Training required for mechanical part of this project!
+     * Arduino code
+     * Anyone interested is welcome to join!
+5. Start working! Ask questions!
+
+
 # 10/10/2016 Meeting
 
 ### Agenda
