@@ -1,3 +1,19 @@
+# 10/31/2016 Meeting
+
+### Agenda
+1. GitHub Updates
+     * I moved some things around because it was getting cluttered
+     * All test programs people have been writing are now in the TestCode folder
+     * When uploading code to GitHub please give the folder a descriptive name and make sure the code is commented!
+2. State of Current In Progress Tasks
+     * UkuleleBot Mechanical: We have the CAD files; review and start deciding on final design
+     * UkuleleBot Electrical: Draw up circuit design
+     * Drum Robots: TomBot has been tested, finish up snareBot and test
+     * Woodwind Robot: Need some more people to work on this
+     * Misc. Software: Raspberry Pi Proof of Concept, more music generation algorithms
+3. If you need something new to work on, or have an idea, talk to me!
+4. Start working! 
+
 # 10/24/2016 Meeting
 
 ### Agenda
