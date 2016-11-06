@@ -6,7 +6,7 @@
      * Arduino code is in progress
      * Need to make more progress finishing up Ukulelebot design and build!
 2. New MIDI interface for software team
-     * Located in folder "MIDI_interface_test", contains three classes and an example processing file
+     * Located in folder "MIDI_interface_test", contains three classes and an example processing file that plays a C chromatic scale.
      * Requires Java SDK and Java sound library
      * Mac users, test the example on your computer to see if you have sound!
      * Need to test with Xylobot
