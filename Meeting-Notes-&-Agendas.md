@@ -1,3 +1,18 @@
+# 11/7/2016 Meeting
+
+### Agenda
+1. UkuleleBot
+     * Circuit is in progress
+     * Arduino code is in progress
+     * Need to make more progress finishing up Ukulelebot design and build!
+2. New MIDI interface for software team
+     * Located in folder "MIDI_interface_test", contains three classes and an example processing file
+     * Requires Java SDK and Java sound library
+     * Mac users, test the example on your computer to see if you have sound!
+     * Need to test with Xylobot
+3. If you need something new to work on, or have an idea, talk to me!
+4. Start working!
+
 # 10/31/2016 Meeting
 
 ### Agenda
