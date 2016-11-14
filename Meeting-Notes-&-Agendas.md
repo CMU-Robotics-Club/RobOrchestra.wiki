@@ -1,3 +1,21 @@
+# 11/14/2016 Meeting
+
+### Agenda
+1. State of Current Tasks
+     * tomBot is done!
+     * finishing up second drumming arm on snareBot. Need to update Arduino code
+     * many music generation algorithms in progress!
+     * circuit and Arduino code for Ukulelebot in progress
+     * need parts list for mechanical design of Ukulelebot so we can finish building!
+2. Some updates on MIDI interface for software team
+     * Sound  works on Mac now, yay!!
+     * We're having trouble accessing Xylobot's MIDI port with the new interface, I'll push the new code when I get it figured out. Just test your algorithms on your speakers for now.
+3. Keep Trello updated!
+     * Check the boards and add yourself to the task you're currently working on if you're not already listed
+     * Ask if you need help doing this
+4. If you need something new to work on, or have an idea, talk to me!
+5. Start working!
+
 # 11/7/2016 Meeting
 
 ### Agenda
