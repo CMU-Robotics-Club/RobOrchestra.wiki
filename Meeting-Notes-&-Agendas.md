@@ -1,3 +1,24 @@
+# 11/21/2016 Meeting
+
+### Agenda
+1. State of Current Tasks
+     * tomBot and snareBot are completed!
+     * circuit and Arduino code for Ukulelebot in progress
+     * need parts list for mechanical design of Ukulelebot so we can finish building!
+     * David is working on creating markov chains from existing pieces of music; anyone else who is interested in working on this is welcome to!
+2. Discuss music generation algorithms
+     * Software team will get together and discuss process on their algorithm ideas
+     * Demo any algorithms that are near completion
+3. Run RobOrchestra with Xylobot, SnareBot and TomBot
+     * For the first time ever we will have xylobot, snarebot and tombot play music together with MIDI accompaniment!
+     * Will review how to set up the robots for a demo
+4. Performance coming up!
+     * A local cub scout group will be visiting roboclub after Thanksgiving break, and several projects are going to demo for them including robOrchestra!
+     * I'll send out an email with date and time details, anyone who is interested in helping set up or present let me know!
+5. If you need something new to work on, or have an idea, talk to me!
+6. Start working!
+
+
 # 11/14/2016 Meeting
 
 ### Agenda
