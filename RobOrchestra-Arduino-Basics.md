@@ -10,4 +10,6 @@ To run your code on an actual Arduino, you will need to connect an Arduino to yo
 ## Learning to Code for Arduino
 Check out the [Language Reference for Arduino](https://www.arduino.cc/en/Reference/HomePage). You can also look at example code by opening the Arduino software and going to File>Examples in the top toolbar.
 
-##More Coming Soon
+##Servos
+
+##Solenoids
