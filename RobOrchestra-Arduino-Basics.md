@@ -13,3 +13,4 @@ Check out the [Language Reference for Arduino](https://www.arduino.cc/en/Referen
 ##Servos
 
 ##Solenoids
+Solenoids are used in Xylobot to hit the keys, and in Ukulelebot to press down the strings. You can control a solenoid with an Arduino by telling it when to push out its pin. A nice tutorial for solenoids with Arduino can be found on [BC-Robotics](https://www.bc-robotics.com/tutorials/controlling-a-solenoid-valve-with-arduino/)
