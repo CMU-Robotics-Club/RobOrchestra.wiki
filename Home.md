@@ -1,8 +1,6 @@
 ![](https://github.com/CMU-Robotics-Club/RobOrchestra/blob/master/wiki%20files/robanner.png)
 
-Welcome to RobOrchestra! We are a project in Carnegie Mellon University's Robotics Club 
-dedicated to making robots that can play a wide range of instruments usually reserved
-for human performance.
+Welcome to RobOrchestra! RobOrchestra is an ongoing project in the Carnegie Mellon Robotics Club that aims to explore the creative possibilities for robotic instruments. We design, build and program robots that read music from MIDI data in order to put on musical performances. Our goal is to create a full robotic orchestra that is able to play from arrangements from standard MIDI files, and is also able to "improvise" unique polyphonic music in real time based off of music generation algorithms developed by our team.
 
 
 ###How it works.
