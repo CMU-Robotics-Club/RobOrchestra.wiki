@@ -11,3 +11,11 @@ A noteOn message is composed of 3 components: channel, pitch and velocity. By se
 
 ###NoteOff Message
 A noteOff message specifies that a previously sent noteOn message should stop playing. Without this message type, all notes would play forever! A noteOff message has the same 3 parameters as a noteOn message, but the velocity value MUST be set to 0. When "turning off" a note, be sure to use the same channel the note was turned on with.
+
+##RobOrchestra MIDI Setup
+All RobOrchestra instruments controlled by Arduinos with MIDI shields that are programmed to listen for MIDI messages. The robots are connected via MIDI cables in a daisy chain. Each robot listens for MIDI messages on a specific channel. Because the robots are connected in a daisy chain, each robot receives all MIDI messages that are sent to the orchestra, but only interprets messages sent to their specific channel.
+
+The orchestra receives MIDI messages from a laptop through a USB-to-MIDI cable. Since MIDI is a universal standard, any program that output MIDI via USB can be used to control RobOrchestra. However, our software team usually uses the Java MIDI Library and Processing to program and send MIDI messages to the orchestra.
+
+##A Note on Timing
+One of the most important aspects of music is WHEN to play notes, but standard MIDI does not have a way to send a message indicating when a noteOn or noteOff message should fire. All MIDI messages are interpreted as soon as they are received. Because of this, MIDI messages must be sent as the time they are to be played. This can be accomplished in Java by using the delay() function, or by using the built in Timer/TimerTask classes to create a scheduler. Examples of both of these solutions can be found in the GitHub Repo under the MIDI_Interface_Test folder
