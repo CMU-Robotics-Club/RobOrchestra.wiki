@@ -15,4 +15,4 @@ Servos are used in all of our percussion robots to control the drum sticks. Ther
 ###Solenoids
 Solenoids are used in Xylobot to hit the keys, and in Ukulelebot to press down the strings. You can control a solenoid with an Arduino by telling it when to push out its pin. A nice tutorial for solenoids with Arduino can be found on [BC-Robotics](https://www.bc-robotics.com/tutorials/controlling-a-solenoid-valve-with-arduino/). Simple example code can be found on the Github repo under Examples/Solenoid_Example
 ###MIDI Library
-Documentation for the MIDI library can be found on the [Arduino MIDI Library Github page](https://github.com/FortySevenEffects/arduino_midi_library/). A example RobOrchestra specific implementation is on the GitHub repo in the folder Examples/Drum_Servo_MIDI.
+Documentation for the MIDI library can be found on the [Arduino MIDI Library Github page](https://github.com/FortySevenEffects/arduino_midi_library/). A template for how a RobOrchestra instrument uses the library can be found on the Github repo under Examples/MIDI_Template.
