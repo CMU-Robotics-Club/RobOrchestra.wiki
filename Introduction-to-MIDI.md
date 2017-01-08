@@ -8,5 +8,6 @@ A noteOn message is composed of 3 components: channel, pitch and velocity. By se
 * **Channel**: When sending a noteOn message, we use the channel parameter to specify which robot we want to play the note. Each robotic instrument is programmed to accept MIDI messages from its specific channel. The channel parameter must be an integer 0-15
 * **Pitch**: This parameter is used to tell the robot which pitch to play. This parameter is represented as an integer. Use the [MIDI Pitch Table](https://cdn.instructables.com/FWX/NBXG/H4AFZWE7/FWXNBXGH4AFZWE7.MEDIUM.jpg) to translate a note name(C4, E3 etc.) to its corresponding MIDI pitch value. For percussion robots, each type of drum has a corresponding "pitch" value as defined in [the Percussion Pitch Table](http://www.cs.uccs.edu/~cs525/midi/keyassi2.jpg)
 * **Velocity**: The velocity value corresponds to volume, and is represented by an integer 0-127. This parameter specifies how loud to play a note, but most RobOrchestra instruments ignore this parameter.
+
 ###NoteOff Message
 A noteOff message specifies that a previously sent noteOn message should stop playing. Without this message type, all notes would play forever! A noteOff message has the same 3 parameters as a noteOn message, but the velocity value MUST be set to 0. When "turning off" a note, be sure to use the same channel the note was turned on with.
