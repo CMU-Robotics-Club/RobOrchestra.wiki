@@ -4,7 +4,7 @@ The software team of RobOrchestra deals with writing the code that controls the 
 * Download [Processing](https://processing.org/download/) and install it. Processing is a java-based software sketchbook that has many convenient libraries for creating audio and visual art.
 * Open Processing. In the toolbar navigate to sketch>import library>add library. In the search bar type in "midi" and the library called "The MidiBus" should come up. Select the library and click install
 * To test your setup, navigate to Examples/MidiBus_TestCode on the github repo and open the file MidiBus_TestCode.pde. The file should open in Processing. Press the play button to run the code. You may have to adjust the output variable to get the correct MIDI output for your computer. The indexes for your computers MIDI outputs will be listed in the console when you run the code.
-* If you are running the test code on a Windows machine, you should hear sound. Mac users may not hear any sound output because OS X does not include a built in MIDI sequencer like Windows does. However, when the orchestra is plugged into a Mac laptop, the laptop will be able to send MIDI messages to the orchestra.
+* If you are running the test code on a Windows machine, you should hear sound. Mac users may not hear any sound output because OS X does not include a built in MIDI sequencer like Windows does. However, when the orchestra is plugged into a Mac machine, it will be able to send MIDI messages to the orchestra.
 
 ## Java Sound API Setup
 * Download the [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) and install it. The Java JDK includes the Sound API that we will use.
