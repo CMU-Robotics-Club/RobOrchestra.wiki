@@ -14,8 +14,11 @@ The software team of RobOrchestra deals with writing the code that controls the 
 * Run the code by pressing the play button. If you are not hearing sound, you may have to alter the deviceIndex variable. Once you run the code, a list of available MIDI Output devices will appear in the console along with their indexes. Alter deviceIndex to these options until you hear sound when the code runs.
 
 ## Using the MidiBus
+
+###Processing
 The MidiBus is a library for Processing that allows us to send MIDI signals to either our computer speakers or to the RobOrchestra via USB. Processing is really a simple IDE for Java, so any java functions or syntax can be used in processing. What separates Processing from Java is that .pde(processing files) all have a setup() and a draw() function. The setup() function is run once when the code starts and then the draw function runs and loops until the program is stopped. Also unlike with Java, not everything in Processing has to be a class. You can define functions and variables directly, like you would in Python.
 
+###Example
 For a simple example of how RobOrchestra uses the MidiBus library, look over the file Examples/MidiBus_TestCode/MidiBus_TestCode.pde on the Github. This program sends the MIDI notes of a chromatic scale to either your computer's speakers, or Xylobot, if it is plugged into your computer.
 
 The function MidiBus.list() prints to the console a list of your computers available MIDI ports. When RobOrchestra is plugged in, it will come up in this list as "USB-MIDI-2.0"(or something similar). Use the output of this function to alter the input and output variables of the MidiBus to route signals to your speakers or to the orchestra
