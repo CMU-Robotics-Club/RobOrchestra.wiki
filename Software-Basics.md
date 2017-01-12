@@ -1,5 +1,11 @@
 The software team of RobOrchestra deals with writing the code that controls the performance of the orchestra using timed MIDI messages. We write music generation algorithms that generate unique polyphonic music in real time. Because many of our algorithms are probability based, you will never hear the same piece twice when running our algorithms! We currently have two different methods we use to send MIDI messages to the orchestra: Processing's MidiBus Library(recommended for windows users) and the Java Sound API(recommended for mac users). Regardless of your computers operating system, it is recommended you set up both methods.
 
+## Java
+The RobOrchestra software team primarily codes in Java. If you are new to Java and object oriented programming, there are many resources online! Some recommended resources:
+* [Java Code Academy Course](https://www.codecademy.com/learn/learn-java), for those new to programming entirely
+* [Object Oriented Programming Terms](https://docs.oracle.com/javase/tutorial/java/concepts/) for those new to object oriented programming
+* [The Java Tutorials](https://docs.oracle.com/javase/tutorial/) comprehensive Java tutorial, good for those with experience in another language
+
 ## MidiBus Setup
 * Download [Processing](https://processing.org/download/) and install it. Processing is a java-based software sketchbook that has many convenient libraries for creating audio and visual art.
 * Open Processing. In the toolbar navigate to sketch>import library>add library. In the search bar type in "midi" and the library called "The MidiBus" should come up. Select the library and click install
