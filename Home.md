@@ -8,10 +8,10 @@ Welcome to RobOrchestra! RobOrchestra is an ongoing project in the Carnegie Mell
 The robots, all powered by Arduinos with MIDI shields, operate via a distributed network.
 A laptop acts as the "conductor", transmitting MIDI siginals through the network of robots. 
 Each robot reads the data and picks out its own part, and then plays it accordingly. We use 
-Processing, a powerful music programming language, to control the orchestra, however it should
-work with nearly any MIDI software.
+the Java Sound API to control the orchestra, however it should
+work with nearly any MIDI library or software.
 
 
 ###Robots.
 
-The orchestra is currently comprised of BassBot, tomBot SnareBot and xyloBot. Currently in progress are ukuleleBot and xyloBot's larger cousin, glockenspielBot
+The orchestra is currently comprised of BassBot, tomBot, SnareBot and xyloBot. Currently in progress are ukuleleBot and xyloBot's larger cousin, glockenspielBot.
