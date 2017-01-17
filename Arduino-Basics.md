@@ -11,7 +11,7 @@ To upload your code to an Arduino board, you will need to connect the Arduino to
 Check out the [Language Reference for Arduino](https://www.arduino.cc/en/Reference/HomePage). You can also look at example code by opening the Arduino software and going to File>Examples in the top toolbar.
 
 ###Servos
-Servos are used in all of our percussion robots to control the drum sticks. There is example code for general servo control with Arduino in the File>Examples section of the top toolbar in the Arduino software. A good RobOrchestra specific example is on the GitHub repo in the folder Examples/Drum_Servo_MIDI.
+Servo motors are used in all of our percussion robots to control the drum sticks. There is example code for general servo control with Arduino in the File>Examples section of the top toolbar in the Arduino software. A good RobOrchestra specific example is on the GitHub repo in the folder Examples/Drum_Servo_MIDI.
 ###Solenoids
 Solenoids are used in Xylobot to hit the keys, and in Ukulelebot to press down the strings. You can control a solenoid with an Arduino by telling it when to push out its pin. A nice tutorial for solenoids with Arduino can be found on [BC-Robotics](https://www.bc-robotics.com/tutorials/controlling-a-solenoid-valve-with-arduino/). Simple example code can be found on the Github repo under Examples/Solenoid_Example
 ###MIDI Library
