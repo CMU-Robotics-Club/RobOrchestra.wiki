@@ -1,5 +1,5 @@
 ##What is MIDI?
-MIDI(Music Instrument Digital Interface) is a technical standard that allows computer equipment to quickly communicate musical data. MIDI works by sending a MIDI message(encoded as an integer) to a computer or digital instrument that then interprets the message and (usually) outputs sound based on the message it receives. By sending MIDI messages to a digital instrument(in our case robotic instruments) we can easily control the music RobOrchestra plays.
+MIDI(Music Instrument Digital Interface) is a technical standard used to quickly communicate musical data. MIDI works by sending a piece of data called a MIDI message to a computer or digital instrument that then interprets the message and (usually) outputs sound based on the message it receives. By sending MIDI messages to our robotic instruments, we can easily control the music RobOrchestra plays.
 
 ##Types of MIDI Messages
 There are several different types of MIDI messages, which are all commonly used to control synthesizers. For the purposes of RobOrchestra we care about primarily about two types of messages: the NoteOn message and the NoteOff message. Details about how messages are encoded can be found in [Dave's MIDI Spec](https://www.cs.cmu.edu/~music/cmsip/readings/davids-midi-spec.htm).
