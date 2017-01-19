@@ -7,10 +7,10 @@ The RobOrchestra software team primarily codes in Java. If you are new to Java a
 * [The Java Tutorials](https://docs.oracle.com/javase/tutorial/) : comprehensive Java tutorial for those with experience in another language
 
 ## MidiBus Setup
+* **Extra Step for Mac**: Download [SimpleSynth](http://notahat.com/simplesynth/) and install it. This is required because OS X does not have a built in MIDI sequencer like Windows does. **THIS PROGRAM MUST BE OPEN WHEN RUNNING YOUR CODE FOR YOU TO HEAR SOUND**
 * Download [Processing](https://processing.org/download/) and install it. Processing is a java-based software sketchbook that has many convenient libraries for creating audio and visual art.
 * Open Processing. In the toolbar navigate to sketch>import library>add library. In the search bar type in "midi" and the library called "The MidiBus" should come up. Select the library and click install.
-* To test your setup, navigate to Examples/MidiBus_TestCode on the Github repo and open the file MidiBus_TestCode.pde. The file should open in Processing. Press the play button to run the code. If you are not hearing sound, you may have to alter the global "output" variable. Once you run the code, a list of available MIDI Output devices will appear in the console along with their indexes. Alter output to these options until you hear sound when the code runs.
-* Mac users may find they do not hear any sound from their speakers no matter which output they choose. This is a known problem with the MidiBus library, therefore it is recommended that Mac users use the Java Sound API when writing their code. Mac should still be able to send MIDI output to the orchestra without any problems using the MidiBus, however.
+* To test your setup, navigate to Examples/MidiBus_TestCode on the Github repo and open the file MidiBus_TestCode.pde. The file should open in Processing. Press the play button to run the code. If you are not hearing sound, you may have to alter the global "output" variable as follows: Once you run the code, a list of available MIDI Output devices will appear in the console along with their indexes. Alter output to these options until you hear sound when the code runs. **Mac users make sure SimpleSynth is running or it will not come up as an output**
 
 ## Java Sound API Setup
 * Download the [Java Developers Kit](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) and install it. The JDK includes the Sound API that we will use.
