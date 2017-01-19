@@ -23,15 +23,15 @@ The RobOrchestra software team primarily codes in Java. If you are new to Java a
 This method has known issues for Mac users. Untested on Linux.
 
 ###Processing
-The MidiBus is a library for Processing that allows us to send MIDI signals to either our computer speakers or to the RobOrchestra via USB. Processing is really a simple IDE for Java, so any java functions or syntax can be used in processing. What separates Processing from Java is that .pde(processing files) all have a setup() and a draw() function. The setup() function is run once when the code starts and then the draw function runs and loops until the program is stopped. Also unlike with Java, not everything in Processing has to be a class. You can define functions and variables directly, like you would in Python.
+The MidiBus is a library for Processing that we use to send MIDI signals to either our computer speakers or to the RobOrchestra via USB. Processing is really just a simple IDE for Java, so any java functions or syntax can be used in processing. What separates Processing from Java is that Processing has built in setup() and a draw() functions.  This is identical to the setup() and loop() functions in Arduino. The setup() function is run once when the code starts and then the draw function runs and loops until the program is stopped. Also unlike with Java, not everything in Processing has to be encompassed in a class. You can define functions and variables directly, much like you would in Python, which is very convenient.
 
 ###Example
-For a simple example of how RobOrchestra uses the MidiBus library, look over the file Examples/MidiBus_TestCode/MidiBus_TestCode.pde on the Github repo. This program sends the MIDI notes of a chromatic scale to either your computer's speakers, or Xylobot if it is plugged into your computer.
+For a simple example of how RobOrchestra uses the MidiBus library, look over the file Examples/MidiBus_TestCode/MidiBus_TestCode.pde on the Github repo. This program sends the MIDI notes of a chromatic scale to either your computer's speakers, or to Xylobot if it is connected to your computer.
 
-The function MidiBus.list() prints to the console a list of your computers available MIDI ports. When RobOrchestra is plugged in, it will come up in this list as "USB-MIDI-2.0"(or something similar). Use the output of this function to alter the input and output variables of the MidiBus to route signals to your speakers or to the orchestra
-
+The function MidiBus.list() prints to the console a list of your computers available MIDI ports. When RobOrchestra is plugged in, it will come up in this list as "USB-MIDI-2.0"(or something similar). Referencing the indexes of the outputs listed by the list() function, you can alter the output variable that the MidiBus object takes as an argument to route MIDI messages to different outputs like your computer speakers or the orchestra.
+ 
 ### Documentation and Resources
-The [MidiBus Library Documentation](http://www.smallbutdigital.com/themidibus/themidibus/package-summary.html) contains information on all MidiBus classes and functions. Of importance to RobOrchestra are the MidiBus class, the Note class, the MidiBus.list() function and the MidiBus.sendNoteOn() function
+The [MidiBus Library Documentation](http://www.smallbutdigital.com/themidibus/themidibus/package-summary.html) contains information on all MidiBus classes and functions. Of importance to RobOrchestra are the MidiBus class, the Note class, the MidiBus.list() function and the MidiBus.sendNoteOn() function.
 
 If you're interested in learning more about processing, you can check out the [Reference and Example pages](https://processing.org/reference/) on the Processing website
 
@@ -39,10 +39,10 @@ If you're interested in learning more about processing, you can check out the [R
 This method works for both Windows and Mac. Untested on Linux.
 
 ### RobOrchestra MIDI Wrappers
-Because writing code using the Java Sound API can get a bit "wordy," RobOrchestra has a library of wrapper classes that can be referenced to substantially simplify your code. These wrapper classes are designed to mimic the flow of working with the MidiBus Library. To use these wrapper classes, copy the files located in the "Java MIDI Wrapper" folder on the github repo into the same directory as your code. This will allow you to reference the classes from your code.
+Because writing code using the Java Sound API can get a bit "wordy," RobOrchestra has a library of wrapper classes that can be referenced to substantially simplify your code. These wrapper classes are designed to mimic the flow of working with the MidiBus Library. To use these wrapper classes, copy the files located in the "Java MIDI Wrapper" folder on the github repo into the directory where you are writing your code. This will allow you to reference the classes from your code.
 
 ### Example
-For a simple example of how RobOrchestra uses the Java Sound API and wrapper classes, look over the file Examples/Midi_Interface_Test/MidiBus_Interface_Test.pde on the Github repo. This program sends the MIDI notes of a chromatic scale to either your computer's speakers, or Xylobot if it is plugged into your computer. It references the three wrapper classes: DeviceList, Orchestra and NoteMessage. This test code is written in Processing(hence the .pde extension), but can easily be modified to a .java file by encompassing the example code into its own class.
+For a simple example of how RobOrchestra uses the Java Sound API wrapper classes, look over the file Examples/Midi_Interface_Test/MidiBus_Interface_Test.pde on the Github repo. This program sends the MIDI notes of a chromatic scale to either your computer's speakers, or to Xylobot if it is plugged into your computer. It references the three wrapper classes: DeviceList, Orchestra and NoteMessage. This test code is written in Processing(hence the .pde extension), but can easily be modified to a valid java file by encompassing the example code into its own class.
 
 ### Documentation and Resources
 For information on the RobOrchestra Wrapper classes and their functions, look over the commented source code in the "Java MIDI Wrapper" folder on the Github.
