@@ -7,9 +7,9 @@ If you are part of the RobOrchestra team, email sadkins@andrew.cmu.edu to reques
 ## Using Trello
 Once you've been added to the RobOrchestra Trello, you can view all project tasks by clicking on the Electrical, Mechanical and Software boards. Each task is represented by a "card."
 ### Adding Yourself to a Card
-If you plan on working on a card that is in progress, simply click the card and click the "add member" button to add yourself. If the card is in the "To-Do section", move it over to the "In Progress" section to document that you've started working on it.
+If you plan on working on a card that is in progress, simply click the card and click the "add member" button to add yourself. If the card is in the "To-Do section", add yourself and drag it over to the "In Progress" section to document that you've started working on it.
 ### Creating a New Card
-If something that needs to be done isn't listed on Trello, add it yourself by clicking the "Add a card" option in the "To-Do" section. Be sure to include a description of the task, and label it with the appropriate category. If the card requires many sub-tasks, you can create a checklist in the card description screen of all the sub-tasks.
+If something that needs to be done isn't listed on Trello, add it yourself by clicking the "Add a card" option in the "To-Do" section. Be sure to include a description of the task, and label it with the appropriate category. If the card requires many sub-tasks, you can create a checklist in the card description screen to list all the sub-tasks.
 ### Working on Cards
 As you work on the cards you are assigned to, try and document your progress at least once a week by adding a comment and checking off completed items on the card's checklist if it has one.
 ### Closing Cards
