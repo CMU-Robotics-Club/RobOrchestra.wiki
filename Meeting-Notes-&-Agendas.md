@@ -1,3 +1,24 @@
+# 1/23/2017 Meeting
+
+### Agenda
+1.  Discuss performances for the semester
+     * BXA Art Show
+     * RoboClub Open House
+     * Philharmonic Preview Party
+     * Meeting of the Minds
+2. Discuss goals for the semester
+     * Ukulelebot! (especially mechanical)
+     * More documentation for music generation algorithms
+     * Update bassBot if interest
+     * Check Trello for Tasks!
+3. There is documentation and tutorials on the GitHub Wiki, look through it!
+4. Software team demos music generation algorithms. Code review.
+5. Test Ukulelebot Arduino code with circuit
+6. Work on things!
+     * Parts list for Ukulelebot
+     * Ukulelebot Circuit
+     * Ukulelebot Arduino code
+
 # 11/21/2016 Meeting
 
 ### Agenda
