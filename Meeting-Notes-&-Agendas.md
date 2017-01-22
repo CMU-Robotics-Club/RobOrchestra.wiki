@@ -7,7 +7,7 @@
      * Philharmonic Preview Party
      * Meeting of the Minds
 2. Discuss goals for the semester
-     * Ukulelebot! (especially mechanical)
+     * Ukulelebot! we need more people on mechanical
      * More documentation for music generation algorithms
      * Update bassBot if interest
      * Check Trello for Tasks!
