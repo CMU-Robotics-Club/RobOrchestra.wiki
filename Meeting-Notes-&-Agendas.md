@@ -4,6 +4,7 @@
 1.  Software
      * Talk about adding graphical interface to code. For changing parameters or just setting I/O ports
      * Improving style/documentation: clearly comment, create a README file with detailed description, and move to the "Music Generation Algorithm" folder on GitHub
+     * Set up the orchestra and play music!
 2. Electrical
      * Test sending simple MIDI messages to Ukulelebot Arduino code with solenoids
      * Go over circuit drawing for Ukulelebot
