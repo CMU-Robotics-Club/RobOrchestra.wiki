@@ -1,3 +1,19 @@
+# 2/21/2017 Meeting
+
+### Agenda
+1.  Software
+     * Talk about adding graphical interface to code. For changing parameters or just setting I/O ports 
+     * Still interest in using a raspi to run roborchestra?
+     * Set up the orchestra and play music!
+2. Electrical
+     * Testing Ukulelebot Arduino code
+     * Soldering for Ukulelebot Circuit
+3. Mechanical
+     * Take measurements for offsets for Ukulelebot
+     * Research small, minimal touch clamps for Ukulelebot
+     * Choose rubber stoppers for bottom of Ukulelebot
+     * Pick a spring for Ukulelebot design based on force measurements(https://www.adafruit.com/products/166)
+
 # 2/6/2017 Meeting
 
 ### Agenda
