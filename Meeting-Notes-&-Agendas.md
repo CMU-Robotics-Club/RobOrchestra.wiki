@@ -1,3 +1,23 @@
+# 9/25/17 Meeting Agenda
+ * Overview of RobOrchestra data flow
+     * How are all the instruments connected?
+     * How are MIDI messages handled?
+     * How can new instruments fit into the system?
+ * Go over structure of what meetings will be like form here on out
+     * Focus on updates and assigning tasks instead of working
+     * Work on project outside of meetings or after
+ * Introductions and task assignments
+     * Add more scales and modes to interactive music generation algorithm
+     * Create music using markov chains from existing music (In progress)
+     * Develop a new music generation algorithm
+     * Design/build a clamp to secure fingering plate to Ukulelebot
+     * Drill holes for thicker Ukulelebot finger plate (requires shop training)  
+     * Solder new MIDI shield
+     * Write Arduino test scripts to test functionality of Ukulelebot and Xylobot
+     * Wire up Ukulelebot circuit to new Arduino and MIDI shield
+     * Begin planning and designing a new instrument (possibly interactive?)
+ * Sara will go over how to set up and operate RobOrchestra for those interested
+
 # 9/18/17 Meeting Agenda
  * Everyone should have their computer set up at this point
      * Everyone should have installed GitHub Desktop and downloaded our repo
