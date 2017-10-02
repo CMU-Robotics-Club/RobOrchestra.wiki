@@ -1,3 +1,18 @@
+# 10/2/17 Meeting Agenda
+ * Project Updates
+     * What has everyone gotten done??
+     * Address any issues that are arising
+     * Next steps for each task?
+ * Mechanical and electrical work together to test circuit and clasping structure
+     * Clamp finger plate to Ukulele
+     * Hot glue pins to finger plate
+     * Use electrical tape to secure circuit connections
+     * Run Ukulele Arduino test code
+ * Set up Xylobot for testing new generation algorithms
+     * Markov chains 
+     * Interactive scales
+ * **No meeting next week** (October 9th)
+
 # 9/25/17 Meeting Agenda
  * Overview of RobOrchestra data flow
      * How are all the instruments connected?
