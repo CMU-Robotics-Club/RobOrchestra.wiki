@@ -1,5 +1,6 @@
 # 10/2/17 Meeting Agenda
  * Project Updates
+     * Clamp parts arrived!
      * What has everyone gotten done??
      * Address any issues that are arising
      * Next steps for each task?
