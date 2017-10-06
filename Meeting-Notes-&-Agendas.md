@@ -1,11 +1,10 @@
 # 10/9/17 Meeting Agenda
- * Software Stuff
-     * More scales and other interactive features
-     * Markov chain stuff
-          * Generic Markov chain done
-          * Discuss what kinds of states we want to use
-          * Create MIDI reader
-          * Eventually combine these into one system
+* More scales and other interactive features
+* Markov chains
+     * Generic Markov chain class done
+     * Discuss what kinds of states we want to use
+     * Create MIDI reader
+     * Eventually combine these into one system
 * Any mechanical/electrical projects people are working on
 
 # 10/2/17 Meeting Agenda
