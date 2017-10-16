@@ -1,3 +1,24 @@
+# 10/16/17 Meeting Agenda
+* Submitted RobOrchestra to 50th Anniversary showcase
+   * November 10th 11:30am-2:30pm
+   * Setup starts at 9am
+* RoboHub
+   * Overarching club project aiming to have ready-to-go demos in the club
+   * Run RobOrchestra off of a dragon 410c board
+   * Start a RobOrchestra demo with just the press of a button
+* UkuleleBot Updates
+   * Circuit and Arduino code pretty much ready to go
+   * Clamp underway
+   * Need some people to start working on the strumming arm
+* Software
+   * Update from last week?
+   * Add drums to Markov chains, and chords
+* Interactive algorithms
+   * Updates from last week?
+* New instrument
+   * Lets start getting a new instrument underway!
+   * Perhaps something interactive, or involving sound synthesis?
+
 # 10/9/17 Meeting Agenda
 * More scales and other interactive features
 * Markov chains
