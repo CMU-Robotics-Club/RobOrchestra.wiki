@@ -1,4 +1,4 @@
-# 10/22/17 Meeting Agenda
+# 10/23/17 Meeting Agenda
 * If you're working on software, make sure you send me your GitHub username so you can get write access
 * Club shelves have been redone, RobOrchestra right by shop door
 * RoboClub Late Night
