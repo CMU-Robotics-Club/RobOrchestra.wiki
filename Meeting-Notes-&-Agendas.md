@@ -1,3 +1,19 @@
+# 10/22/17 Meeting Agenda
+* If you're working on software, make sure you send me your GitHub username so you can get write access
+* Club shelves have been redone, RobOrchestra right by shop door
+* RoboClub Late Night
+   * This Friday the 27th at 10pm, UC black chairs area
+   * RobOrchestra will be DJing!
+   * Come help with set up!
+* Software
+   * Markov chain progress
+   * Interactive interface progress
+* UkuleleBot clamp
+   * Parts lasercut, will test today
+* Distance sensor instrument
+   * Work on implementing direct digital synthesis
+   * Use sensor to control Xylobot
+
 # 10/16/17 Meeting Agenda
 * Submitted RobOrchestra to 50th Anniversary showcase
    * November 10th 11:30am-2:30pm
