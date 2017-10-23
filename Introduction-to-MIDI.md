@@ -19,3 +19,6 @@ The orchestra receives MIDI messages from a laptop through a USB-to-MIDI cable. 
 
 ## A Note on Timing
 One of the most important aspects of music is WHEN to play notes, but standard MIDI protocol does not have a way specify when a noteOn or noteOff message should fire. All MIDI messages are interpreted as soon as they are received. Because of this, MIDI messages must be sent at the time they are to be played. This can be accomplished in Java by using the delay() function, or by using the built in Timer/TimerTask classes to create a scheduler. Examples of both of these solutions can be found in the GitHub Repo under the MIDI_Interface_Test folder. More information on sending MIDI messages to the orchestra can be found on the Software Basics page.
+
+## Arduino MIDI Documentation
+[https://github.com/FortySevenEffects/arduino_midi_library/](https://github.com/FortySevenEffects/arduino_midi_library/)
