@@ -1,4 +1,4 @@
-# 10/30/17 Meetin Agenda
+# 10/30/17 Meeting Agenda
 * Thank you to all who came to help out with Late Night!
 * Discuss CMU 50th Anniversary Celebration
     * RobOrchestra accepted as a submission to Student Exhibition!
