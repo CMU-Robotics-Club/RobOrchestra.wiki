@@ -1,3 +1,21 @@
+# 10/30/17 Meetin Agenda
+* Thank you to all who came to help out with Late Night!
+* Discuss CMU 50th Anniversary Celebration
+    * RobOrchestra accepted as a submission to Student Exhibition!
+    * Will need help with exhibition and setup on November 10th
+    * Written descriptions of algorithms for poster
+* Share Updates
+    * Markov chains
+    * Interactive interface
+    * Distance sensor instrument
+    * Ukulele clamp
+* Assign people to work on Ukulele strumming arm
+* Work on things!
+    * Music generation algorithms
+    * Distance sensor testing 
+    * Strumming arm
+    * Crimping cables for UkuleleBot 
+
 # 10/23/17 Meeting Agenda
 * If you're working on software, make sure you send me your GitHub username so you can get write access
 * Club shelves have been redone, RobOrchestra right by shop door
