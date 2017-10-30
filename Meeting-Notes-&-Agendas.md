@@ -4,6 +4,7 @@
     * RobOrchestra accepted as a submission to Student Exhibition!
     * Will need help with exhibition and setup on November 10th
     * Written descriptions of algorithms for poster
+* GitHub Etiquette 
 * Share Updates
     * Markov chains
     * Interactive interface
