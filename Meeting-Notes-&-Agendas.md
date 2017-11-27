@@ -1,3 +1,30 @@
+# 11/27/17 Meeting Agenda
+* Part Arrivals!
+    * Ultrasonic sensors arrived, they are on the RobOrchestra shelf
+* Share Updates/Current state of projects
+    * Integrating phrases with markov chain mode 
+    * Chord detection (fixing issues with minor and 7th chords)
+    * Distance sensor Xylobot
+    * Ukulele clamp
+    * New music generation algorithms
+* To Do
+    * Laser cut ukulele clamp, drill holes, test
+    * Using a proto board (you can ask an officer for one) solder a permanent circuit for the distance sensor Arduino instrument
+    * Finish distance sensor code(please comment it!) if needed, and push to GitHub
+    * Continue work on current software projects
+* Pending tasks (email Sara if you want to work on one of these this week and need help getting started)
+    * Make extension wires for ukulelebot: this would involve learning how to crimp wires
+    * Design a strumming arm for Ukulelebot: some basic SolidWorks knowledge or willingness to learn is necessary for this
+    * Research and test potential Python MIDI libraries: so we can write a RobOrchestra Python library
+    * Use Google’s Magenta API to create new music generation algorithms
+    * Write your own music generation algorithm or expand upon one of our existing ones
+* What else do you want to make??
+    * If nothing above strikes you as interesting, feel free to come up with your own RobOrchestra subproject
+    * Email Sara if you need any parts for this, we have lots of unallocated money in our budget!
+
+
+
+
 # 10/30/17 Meeting Agenda
 * Thank you to all who came to help out with Late Night!
 * Discuss CMU 50th Anniversary Celebration
