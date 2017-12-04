@@ -9,6 +9,7 @@
         * Google Magenta API?
     * Redesign of percussion robots, adding a hi-hat
     * Wireless communication
+    * Strumming arm for UkuleleBot
 * Finishing existing projects
     * Solder distance sensor circuit
     * Chord detection
