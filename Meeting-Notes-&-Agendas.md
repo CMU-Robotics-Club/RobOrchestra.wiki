@@ -1,3 +1,20 @@
+# 12/4/17 Meeting Agenda
+* Performances on the schedule for next semester
+    * Robotics Club demo at YMCA Maker Space date TBD
+    * Perform at SCS Day on Friday, March 2nd
+* Discuss plans for next semester
+    * RobOrchestra Python library
+    * Music generation algorithm ideas
+        * RobOrchestra with live performers?
+        * Google Magenta API?
+    * Redesign of percussion robots, adding a hi-hat
+    * Wireless communication
+* Finishing existing projects
+    * Solder distance sensor circuit
+    * Chord detection
+    * Phrase generation
+    * Ukulele clamp
+
 # 11/27/17 Meeting Agenda
 * Part Arrivals!
     * Ultrasonic sensors arrived, they are on the RobOrchestra shelf
