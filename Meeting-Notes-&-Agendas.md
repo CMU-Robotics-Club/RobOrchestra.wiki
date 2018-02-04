@@ -1,3 +1,24 @@
+#2/4/17 Meeting Agenda
+* Ongoing mechanical projects: Designing UkuleleBot structures
+* Ongoing electrical projects: Soldering solenoid circuits for Xylobot
+* Ongoing software projects:
+    * Updating Xylobot Arduino code to be able to play chords
+    * Arranging pieces for the orchestra to play
+* Upcoming projects:
+    * Python library for RobOrchestra?
+    * Having Processing produce MIDI files of algorithm outputs?
+    * New algorithms (maybe ML-based?)
+    * Any other projects people have in mind
+
+#1/29/17 Meeting Agenda
+* Updating Xylobot Arduino code
+* Other stuff probably happened...
+
+#1/22/17
+* General regrouping
+* Ordered new Arduino for Xylobot
+* Other stuff probably happened...
+
 # 12/4/17 Meeting Agenda
 * Performances on the schedule for next semester
     * Robotics Club demo at YMCA Maker Space date TBD
