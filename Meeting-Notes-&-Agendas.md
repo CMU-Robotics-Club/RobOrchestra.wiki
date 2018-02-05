@@ -1,4 +1,4 @@
-#2/4/17 Meeting Agenda
+# 2/4/17 Meeting Agenda
 * Ongoing mechanical projects: Designing UkuleleBot structures
 * Ongoing electrical projects: Soldering solenoid circuits for Xylobot
 * Ongoing software projects:
@@ -10,11 +10,11 @@
     * New algorithms (maybe ML-based?)
     * Any other projects people have in mind
 
-#1/29/17 Meeting Agenda
+# 1/29/17 Meeting Agenda
 * Updating Xylobot Arduino code
 * Other stuff probably happened...
 
-#1/22/17
+# 1/22/17
 * General regrouping
 * Ordered new Arduino for Xylobot
 * Other stuff probably happened...
