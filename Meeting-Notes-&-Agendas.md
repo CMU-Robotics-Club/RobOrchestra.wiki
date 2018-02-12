@@ -1,4 +1,20 @@
-# 2/4/17 Meeting Agenda
+# 2/12/18 Meeting Agenda
+* Project Status Reports
+    * Xylobot Arduino code revamp
+    * Xylobot solenoid circuits
+    * Ukulelebot structure
+    * Musescore arrangements
+    * Upcoming software projects
+* Upcoming Events
+    * YMCA Maker Space demo on February 22nd
+    * SCS Day March 2nd
+* To Do
+    * Test Xylobot circuit and Arduino code
+    * Prototype for Ukulelebot structure
+    * Test MuseScore arrangements
+    * Design new percussion robot structures
+
+# 2/4/18 Meeting Agenda
 * Ongoing mechanical projects: Designing UkuleleBot structures
 * Ongoing electrical projects: Soldering solenoid circuits for Xylobot
 * Ongoing software projects:
@@ -10,11 +26,11 @@
     * New algorithms (maybe ML-based?)
     * Any other projects people have in mind
 
-# 1/29/17 Meeting Agenda
+# 1/29/18 Meeting Agenda
 * Updating Xylobot Arduino code
 * Other stuff probably happened...
 
-# 1/22/17
+# 1/22/18
 * General regrouping
 * Ordered new Arduino for Xylobot
 * Other stuff probably happened...
