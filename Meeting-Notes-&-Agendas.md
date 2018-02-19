@@ -1,3 +1,17 @@
+# 2/19/18 Meeting Agenda
+* Status Reports
+    * Ukulelebot structure
+    * Phrase Markov chains(from last semester)
+    * Chord detection
+    * Xylobot Arduino code revamp
+* To Do
+    * Solder and test second solenoid circuit
+    * Test MuseScore arrangements out on orchestra 
+    * Test chord and phrase markov chains out on orchestra
+* Potential New Projects
+    * RobOrchestra for Python
+    * More compact drum robot design
+    * Wireless MIDI communication
 # 2/12/18 Meeting Agenda
 * Project Status Reports
     * Xylobot Arduino code revamp
