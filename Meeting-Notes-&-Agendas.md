@@ -19,6 +19,7 @@
     * Ukulelebot structure
     * Musescore arrangements
     * Upcoming software projects
+    * Scheduling Algorithms
 * Upcoming Events
     * YMCA Maker Space demo on February 22nd
     * SCS Day March 2nd
