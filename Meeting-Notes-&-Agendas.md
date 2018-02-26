@@ -1,3 +1,15 @@
+# 2/26/18 Meeting Agenda
+* Updates
+    * Chord detection code moved to Music Generation Algorithms folder
+    * Xylobot Arduino code completed
+    * Xylobot solenoid circuit replacements done
+* Status Reports/Discussion
+    * Ukulelebot structure
+    * New music generation algorithms
+* To Do
+    * Set up MuseScore with JACK and test
+    * Replace Xylobot Arduino and test new code
+
 # 2/19/18 Meeting Agenda
 * Status Reports
     * Ukulelebot structure
