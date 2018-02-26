@@ -1,5 +1,6 @@
 # 2/26/18 Meeting Agenda
 * Updates
+    * Demoed RobOrchestra to kids last Thursday and they really enjoyed the interactive interface!
     * Chord detection code moved to Music Generation Algorithms folder
     * Xylobot Arduino code completed
     * Xylobot solenoid circuit replacements done
