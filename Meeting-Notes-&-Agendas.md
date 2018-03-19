@@ -1,3 +1,19 @@
+# 3/19/18 Meeting Agenda
+* Updates
+    * Xylobot is now polyphonic woohoo!
+    * Folder for Musescore files added to Github (Repertoire)
+    * Tutorial page for JACK/MuseScore("non algorithmic composition") added to Wiki
+* Status Reports/Discussion
+    * Ukulelebot structure
+    * New music generation algorithms
+* To Do
+    * snareBot fixes
+        * crimp cable connectors
+        * replace broken servo and drumstick
+        * update Arduino code to use new servo
+    * test UkuleleBot structure
+    * begin work on new music generation algorithms
+
 # 2/26/18 Meeting Agenda
 * Updates
     * Demoed RobOrchestra to kids last Thursday and they really enjoyed the interactive interface!
