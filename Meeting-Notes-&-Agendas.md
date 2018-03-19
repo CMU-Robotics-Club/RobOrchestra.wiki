@@ -12,6 +12,7 @@
         * crimp cable connectors
         * replace broken servo and drumstick
         * update Arduino code to use new servo
+    * tuning delay in percussion robots
     * test UkuleleBot structure
     * begin work on new music generation algorithms
 
