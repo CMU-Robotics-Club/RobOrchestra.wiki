@@ -4,6 +4,7 @@
     * Folder for Musescore files added to Github (Repertoire)
     * Tutorial page for JACK/MuseScore("non algorithmic composition") added to Wiki
 * Status Reports/Discussion
+    * incorporating polyphony into existing or new algorithms
     * Ukulelebot structure
     * New music generation algorithms
 * To Do
