@@ -1,3 +1,16 @@
+# 4/2/18 Meeting Agenda
+* Status Reports
+    * Arduino code changes to tomBot and snareBot
+    * Changes to interactive demo algorithm
+    * UkuleleBot
+    * Counterpoint algorithm
+* To Do
+    * Test orchestra on MuseScore files
+    * Test orchestra on fast tempos, look for synchronization issues
+    * Test new interactive demo code
+    * Continue working on UkuleleBot mechanics
+    * Continue working on counterpoint algorithm
+
 # 3/19/18 Meeting Agenda
 * Updates
     * Xylobot is now polyphonic woohoo!
