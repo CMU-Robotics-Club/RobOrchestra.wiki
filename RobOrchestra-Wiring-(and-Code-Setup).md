@@ -4,9 +4,7 @@ Xylobot (and Ukelelebot) power to wall
 
 All Arduinos’ USB cables to USB hub to computer. Turn USB hub on.
 
-Xylobot MIDI cable USB end to USB hub (MIDI end should go to Xylobot MIDI in already)
-
-(White MIDI out cable not used)
+Xylobot MIDI cable USB end to USB hub (MIDI out end should go to Xylobot MIDI in already). (White MIDI in cable not used)
 
 MIDI cables go **from** MIDI through **to** MIDI in
 
