@@ -1,7 +1,6 @@
 Wiring Checklist:
 
-Xylobot (and Ukelelebot) power to wall
-
+Xylobot (and Ukelelebot) power to wall\\
 All Arduinos’ USB cables to USB hub to computer. Turn USB hub on.
 
 Xylobot MIDI cable USB end to USB hub (MIDI end should go to Xylobot MIDI in already)
