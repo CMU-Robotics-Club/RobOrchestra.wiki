@@ -1,9 +1,16 @@
-Checklist:
+Wiring Checklist:
+
 Xylobot (and Ukelelebot) power to wall
-All Arduinos’ USB cables to USB hub to computer
+
+All Arduinos’ USB cables to USB hub to computer. Turn USB hub on.
+
 Xylobot MIDI cable USB end to USB hub (MIDI end should go to Xylobot MIDI in already)
+
 (White MIDI out cable not used)
+
 MIDI cables go **from** MIDI through **to** MIDI in
+
+Code:
 
 When running code, might need to change parameters for the MIDIBus in code (control+F “new MidiBus”, check print output, change numbers)
 
