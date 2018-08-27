@@ -7,6 +7,11 @@ JACK is an application for Windows and OS X that allows you to route audio and M
 ## Installing JACK
 JACK can be downloaded here: [http://www.jackaudio.org/downloads/](http://www.jackaudio.org/downloads/). For both Windows and OS X, download JACK2. Once you have installed JACK on your machine, you should be able to launch an application called "jackPilot." This is the application you will use to route audio from Musescore to RobOrchestra.
 
+## Activating MIDI for JACK
+Before being able to route MIDI using JACK, you need to make a change in the preferences. Launch the jackPilot application, and in the top toolbar navigate to JackPilot->Preferences. Check the 'Activate MIDI' box and save your changes.
+
+(If Preferences is grayed out, it probably means you have an active JACK session running. Stop the session and you should be able to activate the Preferences menu.)
+
 # Musescore
 
 ## Musescore
