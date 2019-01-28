@@ -1,7 +1,7 @@
 **Xylobot:**
 Rhythms seem off/notes not playing:
 - Run TestCode file; Xylobot should play a chromatic scale. Identify the specific notes that aren't playing. You may then need to slide the spacers on the solenoid pins, or replace solenoids if the whole solenoid doesn't work
-Not playing at all:
+Not playing at all:\\
 - Verify wall power is connected (plug plugged into wall, all wires connected)
 - Verify Arduino cable and MIDI cable connected to computer USB
 - Verify code is running
