@@ -1,3 +1,9 @@
+# 1/29/19 Meeting Agenda
+* To Do
+    * Start CADing servo mounts
+    * Debug which wires/solenoids do and don't work on UkuleleBot
+    * Software team: look over interactive demo and figure out how to fit in tempo-CV code
+
 # 4/2/18 Meeting Agenda
 * Status Reports
     * Arduino code changes to tomBot and snareBot
