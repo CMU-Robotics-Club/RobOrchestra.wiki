@@ -9,10 +9,14 @@ Not playing at all:
 - Verify code is running
 
 **Other percussion robots:**
+
 Not playing anything:
+
 - Verify Arduino power cables connected to computer USB
 - Verify MIDI daisy chain assembled correctly (MIDI cable from previous instrument MIDI through to currently non-functioning instrument MIDI in)
 - Verify that the code you're running is supposed to include percussion bots playing. An example of this is the interactive demo
+
 Sticks moving but not hitting drum (if overhitting or not lifting from drum, do the opposite):
+
 - Slide sticks out until they do
 - Worst-case, go into the Arduino code, change servo values, redownload to Arduino
