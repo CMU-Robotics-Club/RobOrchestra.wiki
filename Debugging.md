@@ -18,3 +18,8 @@ Not playing anything:
 Sticks moving but not hitting drum (if overhitting or not lifting from drum, do the opposite):
 - Slide sticks out until they do
 - Worst-case, go into the Arduino code, change servo values, redownload to Arduino
+
+**JackPilot not working:**
+- Go to routing, make sure MuseScore is showing up
+- Connections should be mscore:mscore-midi-1 to system_midi:playback_1, system_midi:playback_2, system_midi:playback_3
+
