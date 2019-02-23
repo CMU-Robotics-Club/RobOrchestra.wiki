@@ -21,5 +21,5 @@ Sticks moving but not hitting drum (if overhitting or not lifting from drum, do 
 
 **JackPilot not working:**
 - Go to routing, make sure MuseScore is showing up
-- Connections should be mscore:mscore-midi-1 to system_midi:playback_1, system_midi:playback_2, system_midi:playback_3
+- Connections should be mscore:mscore-midi-1 to all of: system_midi:playback_1, system_midi:playback_2, and system_midi:playback_3
 
