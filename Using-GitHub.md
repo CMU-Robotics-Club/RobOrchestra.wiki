@@ -4,7 +4,7 @@ GitHub is a version control service that allows many people to collaborate on a 
 If you're planning on contributing to the RobOrchestra project, go through the following steps to set up GitHub on your computer
 * Go to [https://github.com/](https://github.com/) and create an account. Email sadkins@andrew.cmu.edu with your username so you can be added as a contributor to the RobOrchestra repository. 
 * Download the [GitHub Desktop Application](https://desktop.github.com/) and install it. Once it has been installed, restart your computer.
-* Navigate to the online [RobOrchestra GitHub Repo](https://github.com/CMU-Robotics-Club/RobOrchestra) and click the green "Clone or download" button. Then select the "Open in Desktop" option. This will open the RobOrchestra repo in the GitHub Desktop application, which will walk you throw the steps of cloning the repository to your computer.
+* Navigate to the online [RobOrchestra GitHub Repo](https://github.com/CMU-Robotics-Club/RobOrchestra) and click the green "Clone or download" button. Then select the "Open in Desktop" option. This will open the RobOrchestra repo in the GitHub Desktop application, which will walk you through the steps of cloning the repository to your computer.
 * You now have the entire RobOrchestra code base and all documentation saved locally on your computer!
 
 ## Using GitHub
