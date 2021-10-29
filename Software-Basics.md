@@ -8,6 +8,7 @@ The RobOrchestra software team primarily codes in Java. If you are new to Java a
 
 ## MidiBus Setup
 * **Extra Step for Mac**: Download [SimpleSynth](http://notahat.com/simplesynth/) and install it. This is required because OS X does not have a built in MIDI sequencer like Windows does. **THIS PROGRAM MUST BE OPEN WHEN RUNNING YOUR CODE FOR YOU TO HEAR SOUND**
+    * On Mac with a newer OS, download from the last post in this chain: https://github.com/notahat/simplesynth/issues/4
     * If you get an error about Mac OS not being able to check SimpleSynth for malicious software, go into Applications, right click SimpleSynth, click open, and then you can bypass the error message
 * Download [Processing](https://processing.org/download/) and install it. Processing is a java-based software sketchbook that has many convenient libraries for creating audio and visual art. If running Mac OS Catalina or later, instead use [this version](https://github.com/notahat/simplesynth/issues/4#issuecomment-571359975).
 * Open Processing. In the toolbar navigate to sketch>import library>add library. In the search bar type in "midi" and the library called "The MidiBus" should come up. Select the library and click install.
