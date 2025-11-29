@@ -15,3 +15,6 @@ work with nearly any MIDI library or software.
 ### Robots.
 
 The orchestra is currently comprised of tomBot, SnareBot and xyloBot. Currently in progress are ukuleleBot, RoboOboe, and RoboHarmonica.
+
+
+### See our other wiki pages (right sidebar) for more details.
