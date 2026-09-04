@@ -8,6 +8,10 @@ Xylobot MIDI cable USB end to USB hub (MIDI out end should go to Xylobot MIDI in
 
 MIDI cables go **from** MIDI through **to** MIDI in
 
+**Bluetooth Drums (Mac):**
+
+Audio MIDI Setup: Bluetooth Configuration window lets you select drums to connect to
+
 **Code:**
 
 When running code, might need to change parameters for the MIDIBus in code (control+F “new MidiBus”, check the print output of all MIDI output devices, change the third argument (the 1 below) to the number corresponding to the MIO output)
